@@ -5,7 +5,7 @@ A desktop app (Python + PyQt6) that turns a YouTube video, or a whole playlist, 
 Useful for lecture notes, tutorials, slide-based talks and any video you want to study offline.
 
 ---
-[Download The Windows Executable File](https://drive.google.com/file/d/1TzSkkqKUNbieFsOz-kFNhAqfUYZMBhR-/view?usp=sharing)
+[Download The Windows Executable File](https://drive.google.com/file/d/1TzSkkqKUNbieFsOz-kFNhAqfUYZMBhR-/view?usp=sharing) \
 [Download link for 2.0](https://drive.google.com/file/d/1h7_w2sKWoju77UFfVR_5u029M1LqxCYN/view?usp=sharing)
 ## Features
 
